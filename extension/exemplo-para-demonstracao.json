@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "name": "PI · demonstração",
+  "theme": "aurora",
+  "tasks": [
+    {
+      "id": "demo-1",
+      "title": "Preparar apresentação do PI",
+      "project": "demo-pi",
+      "priority": "Alta",
+      "date": "2026-12-18",
+      "done": false,
+      "created": 1797436343831
+    },
+    {
+      "id": "demo-2",
+      "title": "Testar tarefas no painel lateral",
+      "project": "demo-pi",
+      "priority": "Média",
+      "date": "2026-12-17",
+      "done": false,
+      "created": 1797436342831
+    },
+    {
+      "id": "demo-3",
+      "title": "Definir o objetivo da demonstração",
+      "project": "demo-pi",
+      "priority": "Alta",
+      "date": "2026-12-16",
+      "done": true,
+      "created": 1797436341831
+    },
+    {
+      "id": "demo-4",
+      "title": "Comparar os requisitos com a equipe",
+      "project": "demo-produto",
+      "priority": "Média",
+      "date": "2026-12-19",
+      "done": false,
+      "created": 1797436340831
+    },
+    {
+      "id": "demo-5",
+      "title": "Listar os serviços que precisam de API",
+      "project": "demo-produto",
+      "priority": "Baixa",
+      "date": "",
+      "done": true,
+      "created": 1797436339831
+    }
+  ],
+  "projects": [
+    {
+      "id": "demo-pi",
+      "name": "Projeto Integrador",
+      "description": "Demonstração fictícia: organizar a entrega do PI no navegador."
+    },
+    {
+      "id": "demo-produto",
+      "name": "Pesquisa de produto",
+      "description": "Comparar requisitos do desktop com uma extensão."
+    }
+  ],
+  "apps": [
+    {
+      "id": "Asana",
+      "name": "Asana",
+      "url": "https://app.asana.com",
+      "mark": "As",
+      "color": "#ff9aab"
+    },
+    {
+      "id": "Linear",
+      "name": "Linear",
+      "url": "https://linear.app",
+      "mark": "Li",
+      "color": "#aaa1ff"
+    },
+    {
+      "id": "Confluence",
+      "name": "Confluence",
+      "url": "https://www.atlassian.com/software/confluence",
+      "mark": "Co",
+      "color": "#ffffff"
+    },
+    {
+      "id": "Airtable",
+      "name": "Airtable",
+      "url": "https://airtable.com",
+      "mark": "Ai",
+      "color": "#f6c143"
+    },
+    {
+      "id": "GitLab",
+      "name": "GitLab",
+      "url": "https://gitlab.com",
+      "mark": "GL",
+      "color": "#ffffff"
+    },
+    {
+      "id": "Discord",
+      "name": "Discord",
+      "url": "https://discord.com/app",
+      "mark": "Di",
+      "color": "#8372ff"
+    },
+    {
+      "id": "Figma",
+      "name": "Figma",
+      "url": "https://www.figma.com",
+      "mark": "Fi",
+      "color": "#ff9b85"
+    }
+  ],
+  "appModes": {},
+  "focus": {
+    "end": 0,
+    "remaining": 1500,
+    "running": false
+  },
+  "activity": []
+}

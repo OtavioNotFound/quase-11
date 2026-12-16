@@ -1,0 +1,14 @@
+{
+  "name": "quase-11",
+  "version": "1.6.0",
+  "private": true,
+  "type": "module",
+  "description": "Dashboard, temas e janelas reutilizáveis em uma extensão Chrome.",
+  "scripts": {
+    "test": "node --test tests/model.test.mjs tests/windows.test.mjs tests/themes.test.mjs",
+    "package": "node scripts/package.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
